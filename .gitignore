@@ -1,0 +1,226 @@
+# Compiled Objects
+*.o
+*.obj
+*.lo
+*.slo
+*.ko
+*.elf
+
+# Precompiled Headers
+*.gch
+*.pch
+
+# Libraries
+*.a
+*.la
+*.lai
+*.lib
+*.so
+*.so.*
+*.dll
+*.dylib
+
+# Executables
+*.exe
+*.out
+*.app
+*.i*86
+*.x86_64
+*.hex
+*.bin
+
+# Debug Files
+*.dSYM/
+*.su
+*.idb
+*.pdb
+*.ilk
+*.map
+
+# Build Directories
+build/
+bin/
+obj/
+out/
+release/
+debug/
+dist/
+target/
+
+stb_*.h
+
+# Dependency Files
+*.d
+*.dep
+
+# CMake
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+cmake-build-*/
+Makefile.in
+install_manifest.txt
+compile_commands.json
+CTestTestfile.cmake
+_deps/
+
+# Autotools
+autom4te.cache/
+aclocal.m4
+config.h.in
+config.log
+config.status
+configure
+libtool
+stamp-h1
+.deps/
+.libs/
+
+# pkg-config
+*.pc
+
+# Code Coverage
+*.gcno
+*.gcda
+*.gcov
+*.lcov
+coverage/
+*.info
+
+# Profiling
+gmon.out
+perf.data
+perf.data.old
+callgrind.out.*
+cachegrind.out.*
+massif.out.*
+
+# Valgrind
+valgrind*.log
+vgcore.*
+
+# Static Analysis
+cppcheck-results/
+*.cppcheck
+scan-build/
+
+# Documentation
+docs/_build/
+html/
+latex/
+man/
+Doxyfile.bak
+doxygen_warning.log
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# CLion / JetBrains
+.idea/
+*.iml
+
+# Visual Studio
+.vs/
+*.vcxproj.user
+*.ncb
+*.sdf
+*.opensdf
+*.VC.db
+*.VC.opendb
+ipch/
+
+# Xcode
+xcuserdata/
+*.xcworkspace
+*.xccheckout
+DerivedData/
+
+# Eclipse
+.cproject
+.project
+.settings/
+
+# Sublime Text
+*.sublime-workspace
+*.sublime-project
+
+# Vim / Neovim
+*.swp
+*.swo
+*~
+tags
+TAGS
+
+# Emacs
+\#*\#
+.#*
+*.elc
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100
+.Trashes
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# Linux
+.directory
+.Trash-*
+
+# Images
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.bmp
+*.tga
+*.ppm
+*.pgm
+*.pbm
+*.ico
+*.webp
+*.tiff
+*.tif
+*.svg
+*.raw
+
+# Archives
+*.tar
+*.tar.gz
+*.tgz
+*.tar.bz2
+*.tbz2
+*.tar.xz
+*.txz
+*.zip
+*.7z
+*.rar
+*.gz
+*.bz2
+*.xz
+
+# Logs & Temp Files
+*.log
+*.tmp
+*.temp
+*.bak
+*.backup
+*.orig
+*.cache
+core
+core.*
+
+# Misc
+.env
+.env.local
+*.patch
+*.diff
